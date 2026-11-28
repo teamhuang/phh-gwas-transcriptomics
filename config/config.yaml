@@ -1,0 +1,395 @@
+# ============================================================
+# PHH 纯生信整合分析 主配置文件
+# 出血性脑积水 (Post-hemorrhagic Hydrocephalus) MR + 转录组 + 单细胞
+# 所有阈值与方案文档一致；修改后请同步更新 README 的阈值表
+# ============================================================
+
+project:
+  name: "PHH_integrated_bioinformatics"
+  title: "Genetic and transcriptomic evidence identifies candidate genes linking intracranial hemorrhage to hydrocephalus"
+  date: "2026-11-13"
+
+paths:
+  data: "results/01_data"
+  transcriptomics: "results/02_transcriptomics"
+  wgcna: "results/03_wgcna"
+  ml: "results/04_ml"
+  mr: "results/05_mr"
+  coloc: "results/06_coloc_smr"
+  singlecell: "results/07_singlecell"
+  immune: "results/08_immune"
+  confounder: "results/09_confounder"
+  drug: "results/09_drug_docking"
+  report: "results/99_report"
+  logs: "logs"
+
+# ------------------------------------------------------------
+# 1. 遗传学数据（免申请）
+# ------------------------------------------------------------
+genetic:
+
+  # --- 结局: GWAS 汇总统计 ---
+  outcome:
+    finngen_release: "R12"
+    # 终点名已于 2026-11-13 从 R12 manifest 核实（见 results/01_data/finngen_R12_manifest.tsv）
+    endpoints:
+      hydrocephalus: "G6_HYDROCEPH"        # 2897 cases / 463029 controls
+      communicating_hc: "G6_HCCOMM"        # 753 cases（PHH 多为交通性，亚组分析）
+      obstructive_hc: "G6_HCOBSTR"         # 544 cases
+      sah: "I9_SAH"                        # 4180 cases
+      ich: "I9_ICH"                        # 5112 cases
+    finngen_manifest_url: "https://storage.googleapis.com/finngen-public-data-r12/summary_stats/finngen_R12_manifest.tsv"
+    finngen_sumstat_url_template: "https://storage.googleapis.com/finngen-public-data-r12/summary_stats/release/finngen_R12_{endpoint}.gz"
+    min_case: 200                          # 病例数低于此值仅作探索性分析并在文中标注
+
+  # --- 暴露: cis-eQTL ---
+  eqtl:
+    # eQTLGen Phase I (n=31,684, 全血) — 高把握
+    eqtlgen_cis_url: "https://molgenis26.gcc.rug.nl/downloads/eqtlgen/cis-eqtl/2019-01-31-cis-eQTLsFDR0.05-ProbeLevel-CohortInfoRemoved-BonferroniAdded.txt.gz"
+    # GTEx v8 脑区（spatial eQTL 可下载）；组织 ID 需在 portal 核实
+    gtex_tissues:
+      - "Brain_Caudate_basal_ganglia"
+      - "Brain_Cortex"
+      - "Brain_Cerebellum"
+      - "Brain_Hippocampus"
+    gtex_annot_url: "https://storage.googleapis.com/adult-gtex/bulk-gex/v8/single-tissue-cis-qtl/GTEx_Analysis_v8_QTLs_GTEx_Analysis_2017-06-05_v8_genotype_all_associations_annotation.txt"
+    # SMR BESD（Yang Lab，无需申请）
+    smr_besd:
+      base_url: "https://yanglab.westlake.edu.cn/software/smr/#Datafunc"
+      eqtlgen_file: "eQTLGen_cis-eQTLs_besd"       # 需核实确切文件名
+      gtex_v8_full: "GTEx_V8_full.version"
+    cis_window_mb: 1                # ±1 Mb
+    lead_p: 5.0e-8                    # 主阈值
+    lead_p_relaxed: 5.0e-6            # 不足时放宽（结果标注为敏感性分析）
+    clump_r2: 0.001
+    clump_kb: 10000
+    min_f_stat: 10
+
+  # --- 暴露: pQTL ---
+  pqtl:
+    decode:                         # Ferkingstad 2021, 血浆 (n=35,559)
+      note: "deCODE 公共汇总统计；文件较大，按基因区域抓取"
+      base_url: "https://www.decode.com/summarydata/"   # 页面核实具体文件
+    ukbppp:                         # Sun 2023, UKB-PPP (n=54,219)
+      note: "经 Synapse 免费注册获取 sun2023_b.csv；synapse id 需核实（常引为 syn51365588 一类）"
+      synapse_id: "syn51365588"     # 需核实
+    merge: "优先 deCODE；UKB-PPP 作为敏感性/复制"
+
+  # --- LD 参考 ---
+  ld:
+    reference: "1000G EUR"
+    # ieugwasr::ld_clump 需 plink；本地无 plink 时自动走 LDproxy API
+    use_local_plink: false
+    superpopulation: "EUR"
+
+  # --- 反向 MR 与共定位 ---
+  reverse_outcomes:
+    note: "候选基因蛋白水平作为暴露时，用脑积水 SNP 作暴露验证方向"
+
+# ------------------------------------------------------------
+# 2. 转录组数据（GEO；编号需核实，见 README）
+# ------------------------------------------------------------
+transcriptomics:
+  # 纳入规则（写进方法，先于分析预设）
+  inclusion:
+    min_samples_per_group: 5       # 训练集 ≥10 更佳
+    require_explicit_groups: true
+    require_matrix_and_annotation: true
+
+  # 候选 GSE
+  # 2026-11-14 已通过 getGEO(pData) 逐条核实物种/组织/分组列/n/平台。
+  # group_col = pData 中实际承载分组信息的列；
+  # case_pattern = 正则；匹配到的为 case，其余为 control。
+  # 不符直接舍弃，不要勉强。
+  candidate_gse:
+    # --- 人脉络丛组织（CSF 稳态中枢；PHH 关键解剖部位）---
+    - id: GSE110226
+      expected: "人脉络丛组织，AD/FTD/HD vs 正常对照（n=20：对照6/AD7/FTD4/HD3）"
+      organism: "Homo sapiens"
+      role: "discovery"
+      confidence: "高"
+      group_col: "title"
+      case_pattern: "^CP_(ALZ|FTD|HuD)"
+      note: "GPL10379；对照 title 前缀 CP_CTR_（6 例）。疾病组 vs 正常对照（替代方案，非出血）"
+
+    # --- 动脉瘤壁（SAH 上游破裂机制）---
+    - id: GSE13353
+      expected: "颅内动脉瘤壁，破裂(n=11) vs 未破裂(n=8)"
+      organism: "Homo sapiens"
+      role: "discovery"
+      confidence: "高"
+      group_col: "characteristics_ch1"
+      case_pattern: "^ruptured"
+
+    - id: GSE54083
+      expected: "颅内动脉瘤壁，破裂(n=8) vs 未破裂(n=5) vs 浅表颞动脉(n=10)"
+      organism: "Homo sapiens"
+      role: "validation"
+      confidence: "高"
+      group_col: "characteristics_ch1.1"
+      case_pattern: "^status: Ruptured"
+      control_pattern: "^status: Unruptured"
+
+    - id: GSE122897
+      expected: "颅内动脉瘤壁 RNA-seq，破裂 vs 未破裂 vs 对照动脉"
+      organism: "Homo sapiens"
+      role: "validation"
+      confidence: "高"
+      group_col: "characteristics_ch1.3"
+      case_pattern: "tissue/status: Ruptured"
+      control_pattern: "tissue/status: Unruptured"
+
+    # --- 破裂动脉瘤外周血（血液层面出血反应；原 README 误记为 TBI）---
+    - id: GSE36791
+      expected: "破裂颅内动脉瘤外周血表达谱，n=61（对照 vs 破裂动脉瘤）"
+      organism: "Homo sapiens"
+      role: "blood_reference"
+      confidence: "高"
+      group_col: "characteristics_ch1"
+      case_pattern: "group: Ruptured"
+      note: "2026-11-13 核实：标题为「Gene expression profiling of blood in ruptured intracranial aneurysms」，非 TBI"
+
+    # --- 已舍弃：GSE121867 ---
+    # 2026-11-14 核实：70 例全部为 IVH，**无对照**（condition 唯一值
+    # "Intraventricular Brain Hemorrhage"），无法做 case-control DEG。
+    # 其补充文件另含脑积水/VP 分流临床信息，可作为独立临床关联分析使用，
+    # 但不进入本脚本的 DEG 流程。如需启用请确认平台与表达矩阵可用。
+
+  # GEO 检索式（脚本会自动跑，结果存 results/02_transcriptomics/geo_search_results.csv）
+  geo_search_terms:
+    - "(intraventricular hemorrhage OR post-hemorrhagic hydrocephalus OR posthemorrhagic hydrocephalus) AND Homo sapiens[Organism]"
+    - "(choroid plexus) AND (expression profiling OR single cell) AND Homo sapiens[Organism]"
+    - "(subarachnoid hemorrhage OR intracerebral hemorrhage) AND expression profiling[DataSetType] AND Homo sapiens[Organism]"
+    - "(hydrocephalus OR ventriculomegaly) AND (expression profiling OR single cell) AND Homo sapiens[Organism]"
+
+  # DEG 阈值
+  deg:
+    adj_p: 0.05
+    log2fc: 1.0
+    log2fc_relaxed: 0.585          # 小样本放宽
+    # adj.P 无显著基因时降级规则：P<0.05 且 ≥2 个独立数据集方向一致
+    fallback_p: 0.05
+    fallback_consistent_datasets: 2
+
+  # 批次校正
+  combat:
+    run_if_multi_dataset: true
+
+# ------------------------------------------------------------
+# 3. WGCNA（样本 ≥15 才做）
+# ------------------------------------------------------------
+wgcna:
+  min_samples: 15
+  max_genes: 2000               # WGCNA 前置筛选：高变基因上限（blockwiseModules 对 3万基因过慢）
+  soft_power_r2: 0.85
+  soft_power_r2_min: 0.8
+  min_module_size: 30
+  merge_cut_height: 0.25
+  key_module_cor: 0.5
+  key_module_p: 0.05
+  meta_min_datasets: 3             # Fisher-z meta 合并时至少参与的独立数据集数
+  module_membership: 0.8          # |MM| > 0.8
+  gene_significance: 0.2          # |GS| > 0.2
+
+# ------------------------------------------------------------
+# 4. 富集 / PPI
+# ------------------------------------------------------------
+enrichment:
+  go_kegg_q: 0.05
+  gsea_nes: 1.0
+  gsea_fdr: 0.25
+  gsea_min_size: 10
+  gsea_max_size: 500
+  ppi_string_score: 0.4
+  ppi_top_n: 10                   # cytoHubba MCC 前 10（此处用算法复现）
+  orgdb: "org.Hs.eg.db"
+
+# ------------------------------------------------------------
+# 5. 机器学习（可选，不作主线）
+# ------------------------------------------------------------
+ml:
+  enabled: true
+  role: "优先排序工具（小样本，不做诊断主张）"
+  algorithms: ["lasso", "randomforest", "svm_rfe"]
+  min_algorithm_overlap: 2        # ≥2 种算法交集
+  final_gene_count: [3, 6]
+  lasso_folds: 10
+  rf_ntree: 500
+  svm_rfe_folds: 5
+  auc_single: 0.7
+  auc_combined: 0.8
+  bootstrap_n: 1000
+  ci: 0.95
+  require_external_validation: true
+
+# ------------------------------------------------------------
+# 6. 孟德尔随机化（核心主线）
+# ------------------------------------------------------------
+mr:
+  ivw_p: 0.05
+  fdr: 0.05
+  methods_main: ["IVW"]           # 单 SNP → Wald ratio
+  methods_sensitivity: ["MR Egger", "Weighted median", "Weighted mode"]
+  heterogeneity_q_p: 0.05
+  egger_intercept_p: 0.05
+  presso_global_p: 0.05
+  leave_one_out: true
+  steiger_directionality: true
+  steiger_r2_cutoff: 0.01
+  reverse_mr: true
+  # 反向 MR 的设计要点（scripts/05b_reverse_mr.R）：
+  #   - 暴露 = 疾病全基因组显著 SNP（G6_HYDROCEPH / I9_SAH）；
+  #     G6_HCCOMM / G6_HCOBSTR / I9_ICH 的全基因组显著 SNP 为 0–1 个 → 不做。
+  #   - 结局侧必须用 eQTLGen **全量** cis-eQTL（BESD 经 `smr --beqtl-summary --query 1.0`
+  #     提取，127,337,391 行），不能用本地「仅显著」的 eQTLGen 文本文件
+  #     （那是按结局显著性预筛的，会造成条件化偏倚）。
+  #   - 结局是基因表达 → 效应量是标准化 beta（非 OR），只用 mr() 的 b/se。
+  #   - 结果以位点级信号解读：IV 会收敛到少数几个疾病位点，
+  #     且 IV 位点上的 eQTL 通常属于邻近基因而非该基因自身最强 cis-eQTL。
+  # 候选基因上限：3,000+ DEG × 5 结局 × (MR-PRESSO) 需要数十小时。
+  # 取「方案预设先验基因 ∪ 反向 MR 基因 ∪ 方向一致基因 ∪ 按 |logFC| 排名的 DEG」的前 N 个。
+  # 250 而非 150：反向 MR 得到 92 个基因，与原 150 候选只有 6 个重叠，
+  # 不扩容则正向/反向无法做 beta 符号对照（方向性检验的核心）。
+  max_candidates: 250
+  phenoscan_confounders:
+    - "hypertension"
+    - "anticoagulant"
+    - "lipid"
+    - "smoking"
+    - "BMI"
+  # IV 混杂检验（scripts/09_confounder_check.R）
+  # PhenoScanner 主机在本机不可达（curl 全部端点返回 000，WebFetch 返回 502），
+  # 且其 API 需注册 token → 改用 FinnGen R12 同源汇总统计（与结局同祖源、同 GRCh38，
+  # 按 rsID 精确匹配）。混杂表型清单与 09_confounder_download.sh 一一对应。
+  confounder_check:
+    enabled: true
+    p_threshold: 5.0e-8
+    source: "FinnGen R12 (finngen-public-data-r12)"
+    traits:
+      - {endpoint: "I9_HYPTENS", label: "hypertension"}
+      - {endpoint: "BMI_IRN", label: "bmi"}
+      - {endpoint: "RX_STATIN", label: "lipid_treatment"}
+      - {endpoint: "RX_ANTIHYP", label: "antihypertensive"}
+      - {endpoint: "CURRENT_SMOKER", label: "smoking_current"}
+      - {endpoint: "EVER_SMOKER", label: "smoking_ever"}
+      - {endpoint: "I9_AF", label: "atrial_fibrillation"}
+      - {endpoint: "I9_CHD", label: "chd"}
+      - {endpoint: "I9_STR", label: "stroke"}
+      - {endpoint: "I9_MI_STRICT", label: "myocardial_infarction"}
+      - {endpoint: "T2D", label: "type2_diabetes"}
+      - {endpoint: "E4_OBESITY", label: "obesity"}
+      - {endpoint: "G6_SLEEPAPNO_INCLAVO", label: "sleep_apnoea"}
+      - {endpoint: "F5_DEPRESSIO", label: "depression"}
+      - {endpoint: "M13_OSTEOPOROSIS", label: "osteoporosis"}
+      - {endpoint: "I9_CVD_HARD", label: "cvd_hard"}
+      - {endpoint: "I9_ATHSCLE", label: "atherosclerosis"}
+  strobe_mr_checklist: true
+
+# ------------------------------------------------------------
+# 7. 共定位与 SMR
+# ------------------------------------------------------------
+coloc_smr:
+  coloc:
+    p1: 1.0e-4                      # GWAS 区域 SNP 先验
+    p2: 1.0e-4
+    p12: 1.0e-5
+    eqtl_p: 5.0e-8                 # 选入共定位区域的 eQTL 显著性阈值
+    region_half_window_bp: 500000 # 区域 = eQTL 显著 SNP 中位位置 ±500kb
+    min_common_snps: 5           # eQTL 与 GWAS 共有 SNP 少于此数则跳过
+    max_candidates: 60           # 共定位基因上限（MR 证据基因 + 方向一致 + 补充 DEG）
+    pp_h4_strong: 0.8
+    pp_h4_suggestive: 0.5         # 0.5–0.8 → "提示性"
+  smr:
+    fdr: 0.05
+    heidi_p: 0.05
+    heidi_nsnp_min: 10
+    smr_binary: "external/smr-1.3.1-win-x86_64/smr-1.3.1-win.exe"
+  # 高置信候选基因标准：MR 显著 且 (PP.H4>0.8 或 SMR/HEIDI 通过)
+  high_confidence_rule: "MR_sig AND (coloc OR smr)"
+
+# ------------------------------------------------------------
+# 8. 单细胞
+# ------------------------------------------------------------
+singlecell:
+  datasets:
+    - name: "Dani2021_choroid_plexus"
+      source: "GEO"
+      gse: "GSE168704"            # 需核实（Dani et al. 2021 Nat Neurosci 小鼠脉络丛）
+      organism: "Mus musculus"
+      role: "choroid_plexus_reference"
+    - name: "Siletti2023_human_brain"
+      source: "CELLxGENE"
+      note: "人类成人全脑图谱；按需下载子集"
+      organism: "Homo sapiens"
+      role: "human_brain_reference"
+    - name: "disease_scRNA"
+      source: "GEO"
+      search: "single-cell + hemorrhage/hydrocephalus"
+      role: "disease_state"
+  qc:
+    nfeature_min: 200
+    nfeature_max: 6000
+    mt_pct_max: 0.10              # 脑组织可放宽至 0.20（config 可调）
+    mt_pct_max_brain: 0.20
+    remove_doublets: true
+  integration:
+    method: "harmony"
+    npc: [15, 30]
+    resolution: [0.3, 0.8]
+  markers:
+    log2fc: 0.25
+    min_pct: 0.25
+    adj_p: 0.05
+  target_celltypes:
+    - "choroid plexus epithelium"
+    - "ependymal"
+    - "microglia/macrophage"
+    - "astrocyte"
+  gene_pass_rule: "pct.exp > 0.25 且平均表达位于该细胞类型前 50%"
+  localization:
+    min_cells: 50                # 定位所需的最小 cluster 细胞数（避免 1-2 细胞伪 top）
+  hpa_validation: true           # Human Protein Atlas 脑/脉络丛 IHC + RNA
+  hpa_max_genes: 250             # HPA 查询上限（每个基因 2 次 HTTP 请求，全量 1,000+ 过慢）
+
+# ------------------------------------------------------------
+# 9. 免疫浸润（可选）
+# ------------------------------------------------------------
+immune:
+  cibersort_perm: 1000
+  cibersort_p: 0.05
+  method_crosscheck: ["CIBERSORT", "ssGSEA", "xCell"]
+  wilcoxon_p: 0.05
+  gene_cell_cor: 0.3
+  gene_cell_cor_p: 0.05
+  spearman: true
+
+# ------------------------------------------------------------
+# 10. 药物预测与分子对接
+# ------------------------------------------------------------
+drug:
+  databases: ["DGIdb", "CTD", "DSigDB_Enrichr", "DrugBank_open"]
+  enrichr_libraries: ["DSigDB", "Drug_Perturbations_from_GEO_down", "LINCS_L1000_Chem_Pert_down"]
+  adj_p: 0.05
+  docking:
+    pdb_resolution_max: 2.5       # 无高分辨结构 → AlphaFold pLDDT > 70
+    alphafold_plddt_min: 70
+    vina_exhaustiveness: 16
+    binding_strong: -7.0          # kcal/mol, ≤ -7 较强
+    binding_medium: -5.0          # -5 ~ -7 中等
+    redock_rmsd_max: 2.0          # 共晶配体重对接 RMSD < 2 Å
+    md_ns: 100                    # 可选
+    md_engine: "GROMACS"          # 本机未装则跳过并标注
+  disclaimer: "对接结果仅说明潜在可成药性，不构成有效药物结论"
+
+# ------------------------------------------------------------
+# 11. 全局
+# ------------------------------------------------------------
+global:
+  seed: 20261113
+  threads: max
+  colorblind_palette: "Okabe-Ito"
+  figure_dpi: 600
+  figure_format: ["pdf", "png"]
+  gene_id_type: "SYMBOL"          # 统一输出 HGNC symbol；BED 侧转换 Ensembl
+  species_note: "动物数据需 Ensembl BioMart 同源转换并标注物种"
+  language_of_report: "zh-CN"

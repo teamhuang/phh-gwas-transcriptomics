@@ -1,0 +1,24 @@
+# ---- data & results (large; reproducible from scripts per README) ----
+results/
+logs/
+*.log
+Rplots.pdf
+
+# ---- raw data leftovers in root ----
+GSE122897/
+*.tbi
+*.gz
+
+# ---- manuscript & submission (unpublished; excluded per repo policy: code-only) ----
+results/99_JTM_manuscript/
+
+# ---- external binaries ----
+external/
+
+# ---- OS / editor ----
+Thumbs.db
+.DS_Store
+*.tmp
+
+# ---- git itself ----
+.gitignore.bak
