@@ -1,0 +1,8 @@
+attempt,url,result
+dbGaP legacy SGA tool (gapplusdev),https://www.ncbi.nlm.nih.gov/projects/gapplusdev/sga.cgi,404 Not Found (service retired)
+dbGaP analyses FTP (public pha files),https://ftp.ncbi.nlm.nih.gov/dbgap/analyses/public/,404 Not Found (directory retired)
+dbGaP beta API /analyses/{accession}/,https://dbgap.ncbi.nlm.nih.gov/beta/api/analyses/phs001925/,400/HTML - requires authenticated session; anonymous access not available
+dbGaP beta API /analyses/pha010398.1/,https://dbgap.ncbi.nlm.nih.gov/beta/api/analyses/pha010398.1/,400 HTML (invalid-format response for anonymous request)
+MVP GWAS portal,https://mvpgwas.research.va.gov/ ; https://research.va.gov/mvp/summary-statistics/ ; https://mvp.research.va.gov/,500/502 errors or 404 - no public summary-statistics download found
+"MVP study FTP (phs001925, phs003351, phs001787)",https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001925/ etc.,Directories exist but contain only manifest/pheno summaries/release notes; no pha analysis or GWAS summary-statistics files
+dbGaP esearch (db=gap),https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=gap&term=pha010398,0 hits - pha accessions not indexed in esearch db=gap

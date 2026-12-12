@@ -1,0 +1,16 @@
+locus,gene,outcome,window_mb,analysis,n_snps,PP4,NSNPS
+chr16,RP11-252K23.2,sah,0.5,coloc.abf_base,3094,0.992741545375183,3094
+chr16,RP11-252K23.2,sah,0.75,coloc.abf_base,4964,0.992741562120578,4964
+chr16,RP11-252K23.2,sah,1,coloc.abf_base,6253,0.992741567866365,6253
+chr16,BCAR1,sah,0.5,coloc.abf_base,3556,5.80042237247957e-10,3556
+chr16,BCAR1,sah,0.75,coloc.abf_base,5603,5.8002936055013e-10,5603
+chr16,BCAR1,sah,1,coloc.abf_base,6591,5.80025985092349e-10,6591
+chr22,TRIOBP,hydrocephalus,0.5,coloc.abf_base,2768,0.967306513140294,2768
+chr22,TRIOBP,hydrocephalus,0.75,coloc.abf_base,4220,0.967304287328345,4220
+chr22,TRIOBP,hydrocephalus,1,coloc.abf_base,5701,0.967301109243851,5701
+chr22,GCAT,hydrocephalus,0.5,coloc.abf_base,2768,1.2455465590774e-05,2768
+chr22,GCAT,hydrocephalus,0.75,coloc.abf_base,4220,1.24545723566187e-05,4220
+chr22,GCAT,hydrocephalus,1,coloc.abf_base,5693,1.24532949189019e-05,5693
+chr22,H1F0,hydrocephalus,0.5,coloc.abf_base,2767,0.0104147406347335,2767
+chr22,H1F0,hydrocephalus,0.75,coloc.abf_base,4219,0.0104140145789626,4219
+chr22,H1F0,hydrocephalus,1,coloc.abf_base,5716,0.0104129643999118,5716

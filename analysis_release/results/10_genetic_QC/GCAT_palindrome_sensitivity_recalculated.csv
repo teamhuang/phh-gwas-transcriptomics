@@ -1,0 +1,3 @@
+analysis,n_iv,b,se,OR,OR_lo,OR_hi,p,Q,Q_df,Q_p,matches_original_main_or,Q_note
+all_five_instruments_including_palindrome,5,0.360397201384804,0.11010130412093,1.43389884807109,1.15557568146031,1.77925681501131,0.00106290698173604,13.121870802347,4,0.0106954112106096,FALSE,Cochran Q recomputed from the instruments in this analysis
+four_nonpalindromic_instruments_main_qc,4,0.663936735456898,0.13993425085024,1.94242411227552,1.47648697967296,2.55539770000887,2.08884174738672e-06,0.770003876529185,3,0.85662742296149,TRUE,Cochran Q recomputed from the instruments in this analysis

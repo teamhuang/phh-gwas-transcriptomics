@@ -1,0 +1,2 @@
+SNP,conf_label,n_genes,n_same,n_opposite,flips_across_genes
+rs1003689,bmi,2,1,1,TRUE

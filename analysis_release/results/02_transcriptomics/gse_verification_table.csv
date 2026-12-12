@@ -1,0 +1,6 @@
+gse,platform,n_samples,expected,confidence,role,status
+GSE110226,GPL10379,20,"Human choroid plexus tissue, AD/FTD/HD vs controls (n=20: controls 6 / AD 7 / FTD 4 / HD 3)",high,discovery,loaded
+GSE13353,GPL570,19,"Intracranial aneurysm wall, ruptured (n=11) vs unruptured (n=8)",high,discovery,loaded
+GSE54083,GPL4133,23,"Intracranial aneurysm wall, ruptured (n=8) vs unruptured (n=5) vs superficial temporal artery (n=10)",high,validation,loaded
+GSE122897,GPL16791,60,"Intracranial aneurysm wall RNA-seq, ruptured vs unruptured vs control artery",high,validation,loaded
+GSE36791,GPL10558,61,"Peripheral blood expression of ruptured intracranial aneurysm, n=61 (controls vs ruptured aneurysm)",high,blood_reference,loaded

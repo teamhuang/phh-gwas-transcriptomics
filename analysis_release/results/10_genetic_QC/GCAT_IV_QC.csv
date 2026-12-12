@@ -1,0 +1,6 @@
+gene,outcome_set,SNP,effect_allele.exposure,other_allele.exposure,beta.exposure,se.exposure,pval.exposure,F_stat,effect_allele.outcome,other_allele.outcome,beta.outcome,se.outcome,pval.outcome,is_palindrome,included_in_qc_main_analysis,effect_allele_frequency,exposure_effect_scale
+GCAT,hydrocephalus,rs111501686,T,C,0.119635452257187,0.0189524510894726,2.7474e-10,39.84639376,T,C,0.0492396,0.118529,0.677832,FALSE,TRUE,,eQTLGen Zscore/sqrt(NrSamples); not verified as expression SD
+GCAT,hydrocephalus,rs112558299,G,C,0.292267264523641,0.00563624075833846,1.6769846438804e-308,2688.941025,G,C,-0.0388402,0.0521372,0.456294,TRUE,FALSE,,eQTLGen Zscore/sqrt(NrSamples); not verified as expression SD
+GCAT,hydrocephalus,rs1129448,G,A,0.18797575338672,0.00561824351612075,1.9689e-245,1119.44445561,G,A,0.128142,0.026727,1.63106e-06,FALSE,TRUE,,eQTLGen Zscore/sqrt(NrSamples); not verified as expression SD
+GCAT,hydrocephalus,rs186669991,T,G,0.151522319417278,0.00667869916417384,5.9934e-114,514.71811876,T,G,-0.0774602,0.221971,0.727115,FALSE,TRUE,,eQTLGen Zscore/sqrt(NrSamples); not verified as expression SD
+GCAT,hydrocephalus,rs75464485,A,G,0.0380552827243832,0.00608524277218017,4.011e-10,39.10876369,A,G,0.00150224,0.110765,0.989179,FALSE,TRUE,,eQTLGen Zscore/sqrt(NrSamples); not verified as expression SD

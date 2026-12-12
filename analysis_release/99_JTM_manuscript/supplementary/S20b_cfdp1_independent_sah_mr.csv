@@ -1,0 +1,4 @@
+analysis,detail,estimate,checks
+CFDP1 independent-outcome MR - UKB-FinnGen-BBJ SAH meta (GCST90018923),IVW (n_iv=4),"b=0.3779, OR 1.459 [1.142-1.864], P=0.002483, Q_p=0.958",effect alleles aligned to exposure; variants bridged by chr+pos+alleles (GRCh37)
+CFDP1 independent-outcome MR - UKB-FinnGen-BBJ SAH meta (GCST90018923),Wald (rs1017239),"b=0.3857, OR 1.471 [1.147-1.885], P=0.002344",effect alleles aligned to exposure; variants bridged by chr+pos+alleles (GRCh37)
+CFDP1 independent-outcome MR - BBJ-only SAH (GCST90018703),Wald (rs1017239),"b=0.4784, OR 1.613 [1.128-2.308], P=0.008786",effect alleles aligned to exposure; variants bridged by chr+pos+alleles (GRCh37)

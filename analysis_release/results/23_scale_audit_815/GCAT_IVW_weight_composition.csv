@@ -1,0 +1,9 @@
+scale,SNP,w_pct
+pipeline(audit) hydrocephalus,rs111501686,1.9948883993347508
+pipeline(audit) hydrocephalus,rs1129448,96.86152338622182
+pipeline(audit) hydrocephalus,rs186669991,0.9124494134281371
+pipeline(audit) hydrocephalus,rs75464485,0.23113880101529308
+primary(raw) hydrocephalus,rs1129448,65.34572750743503
+primary(raw) hydrocephalus,rs186669991,30.045464194353798
+primary(raw) hydrocephalus,rs75464485,2.282838013909382
+primary(raw) hydrocephalus,rs111501686,2.3259702843018037

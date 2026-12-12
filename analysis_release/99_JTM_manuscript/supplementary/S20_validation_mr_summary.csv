@@ -1,0 +1,5 @@
+part,analysis,detail,estimate
+a,GCAT brain-side validation (GTEx v10 spinal cord cis-eQTL),"rs11703407 (C/T, MAF 0.303); exposure beta=0.5466 se=0.0704 F=60.3; FinnGen outcome beta=0.1329 se=0.0277","Wald OR 1.275 [1.135-1.434], P=4.56e-05"
+b,CFDP1 independent-outcome MR - UKB-FinnGen-BBJ SAH meta (GCST90018923),IVW (n_iv=4),"b=0.3779, OR 1.459 [1.142-1.864], P=0.002483, Q_p=0.958"
+b,CFDP1 independent-outcome MR - UKB-FinnGen-BBJ SAH meta (GCST90018923),Wald (rs1017239),"b=0.3857, OR 1.471 [1.147-1.885], P=0.002344"
+b,CFDP1 independent-outcome MR - BBJ-only SAH (GCST90018703),Wald (rs1017239),"b=0.4784, OR 1.613 [1.128-2.308], P=0.008786"

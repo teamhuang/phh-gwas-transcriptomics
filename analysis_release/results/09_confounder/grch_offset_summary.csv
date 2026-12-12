@@ -1,0 +1,12 @@
+metric,value
+n_snps,369
+n_chr_mismatch_dropped,0
+offset_min,0
+offset_median,326511
+offset_p90,647845.999999998
+offset_p99,2614916
+offset_max,2865122
+n_needing_shift_gt_500kb,54
+n_needing_shift_gt_700kb,37
+n_needing_shift_gt_1_5Mb,13
+min_safe_position_window_bp,2865122

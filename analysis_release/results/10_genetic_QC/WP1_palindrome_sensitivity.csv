@@ -1,0 +1,14 @@
+item,value
+palindromic_iv,rs112558299
+full_5iv_ivw_OR,1.433898848
+full_5iv_OR_lo,1.155575681
+full_5iv_OR_hi,1.779256815
+full_5iv_p,0.001062907
+full_5iv_Q_p,0.010695411
+excl_4iv_ivw_OR,1.942424112
+excl_4iv_OR_lo,1.476486980
+excl_4iv_OR_hi,2.555397700
+excl_4iv_p,2.088842e-6
+excl_4iv_Q_p,0.856627423
+matches_main_analysis,4-IV estimate exactly matches the original reported main result
+interpretation,The archived five-IV file includes a palindromic SNP with missing exposure EAF. The main estimate corresponds to the four non-palindromic IVs. Superseded on 2026-11-20 by direct R recalculation; see GCAT_IV_QC.csv and GCAT_palindrome_sensitivity_recalculated.csv.

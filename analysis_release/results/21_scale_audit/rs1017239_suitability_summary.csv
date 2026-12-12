@@ -1,0 +1,5 @@
+SNP,rows_tested,n_sig_rows,n_sig_endpoints,endpoints,min_p
+rs1017239,85,10,2,I9_CHD;I9_MI_STRICT,7.36716e-12
+rs144287946,85,0,0,,0.0852511
+rs66685023,85,0,0,,0.0040928
+rs7206731,85,0,0,,0.00118806

@@ -1,0 +1,263 @@
+symbol,entrez,go_id,term,ontology
+GCAT,23464,GO:0006520,amino acid metabolic process,BP
+GCAT,23464,GO:0006567,L-threonine catabolic process,BP
+GCAT,23464,GO:0005634,nucleus,CC
+GCAT,23464,GO:0005654,nucleoplasm,CC
+GCAT,23464,GO:0005737,cytoplasm,CC
+GCAT,23464,GO:0005739,mitochondrion,CC
+GCAT,23464,GO:0016607,nuclear speck,CC
+GCAT,23464,GO:0008890,glycine C-acetyltransferase activity,MF
+GCAT,23464,GO:0016740,transferase activity,MF
+GCAT,23464,GO:0016746,acyltransferase activity,MF
+GCAT,23464,GO:0030170,pyridoxal phosphate binding,MF
+CFDP1,10428,GO:0006338,chromatin remodeling,BP
+CFDP1,10428,GO:0000776,kinetochore,CC
+CFDP1,10428,GO:0000812,Swr1 complex,CC
+CFDP1,10428,GO:0005634,nucleus,CC
+CFDP1,10428,GO:0005694,chromosome,CC
+TRIOBP,11078,GO:0030047,actin modification,BP
+TRIOBP,11078,GO:0051016,barbed-end actin filament capping,BP
+TRIOBP,11078,GO:0051301,cell division,BP
+TRIOBP,11078,GO:1900026,positive regulation of substrate adhesion-dependent cell spreading,BP
+TRIOBP,11078,GO:0000781,"chromosome, telomeric region",CC
+TRIOBP,11078,GO:0005634,nucleus,CC
+TRIOBP,11078,GO:0005813,centrosome,CC
+TRIOBP,11078,GO:0005925,focal adhesion,CC
+TRIOBP,11078,GO:0015629,actin cytoskeleton,CC
+TRIOBP,11078,GO:0030496,midbody,CC
+TRIOBP,11078,GO:0120044,stereocilium base,CC
+TRIOBP,11078,GO:0003779,actin binding,MF
+TRIOBP,11078,GO:0005515,protein binding,MF
+TRIOBP,11078,GO:0031267,small GTPase binding,MF
+TRIOBP,11078,GO:0031625,ubiquitin protein ligase binding,MF
+TRIOBP,11078,GO:0045159,myosin II binding,MF
+TRIOBP,11078,GO:0051015,actin filament binding,MF
+MICALL1,85377,GO:0002042,cell migration involved in sprouting angiogenesis,BP
+MICALL1,85377,GO:0006612,protein targeting to membrane,BP
+MICALL1,85377,GO:0006897,endocytosis,BP
+MICALL1,85377,GO:0006898,receptor-mediated endocytosis,BP
+MICALL1,85377,GO:0015031,protein transport,BP
+MICALL1,85377,GO:0030036,actin cytoskeleton organization,BP
+MICALL1,85377,GO:0031175,neuron projection development,BP
+MICALL1,85377,GO:0032456,endocytic recycling,BP
+MICALL1,85377,GO:0032458,slow endocytic recycling,BP
+MICALL1,85377,GO:0036010,protein localization to endosome,BP
+MICALL1,85377,GO:0060271,cilium assembly,BP
+MICALL1,85377,GO:0061512,protein localization to cilium,BP
+MICALL1,85377,GO:0097320,plasma membrane tubulation,BP
+MICALL1,85377,GO:0120036,plasma membrane bounded cell projection organization,BP
+MICALL1,85377,GO:0005770,late endosome,CC
+MICALL1,85377,GO:0005814,centriole,CC
+MICALL1,85377,GO:0005829,cytosol,CC
+MICALL1,85377,GO:0005886,plasma membrane,CC
+MICALL1,85377,GO:0005912,adherens junction,CC
+MICALL1,85377,GO:0005929,cilium,CC
+MICALL1,85377,GO:0010009,cytoplasmic side of endosome membrane,CC
+MICALL1,85377,GO:0030054,cell junction,CC
+MICALL1,85377,GO:0031902,late endosome membrane,CC
+MICALL1,85377,GO:0034451,centriolar satellite,CC
+MICALL1,85377,GO:0055038,recycling endosome membrane,CC
+MICALL1,85377,GO:0060170,ciliary membrane,CC
+MICALL1,85377,GO:0005515,protein binding,MF
+MICALL1,85377,GO:0008093,cytoskeletal anchor activity,MF
+MICALL1,85377,GO:0030674,protein-macromolecule adaptor activity,MF
+MICALL1,85377,GO:0031267,small GTPase binding,MF
+MICALL1,85377,GO:0042802,identical protein binding,MF
+MICALL1,85377,GO:0045296,cadherin binding,MF
+MICALL1,85377,GO:0046872,metal ion binding,MF
+MICALL1,85377,GO:0051015,actin filament binding,MF
+MICALL1,85377,GO:0070300,phosphatidic acid binding,MF
+TOMM22,56993,GO:0006886,intracellular protein transport,BP
+TOMM22,56993,GO:0015031,protein transport,BP
+TOMM22,56993,GO:0030150,protein import into mitochondrial matrix,BP
+TOMM22,56993,GO:0045040,protein insertion into mitochondrial outer membrane,BP
+TOMM22,56993,GO:0070585,protein localization to mitochondrion,BP
+TOMM22,56993,GO:0005739,mitochondrion,CC
+TOMM22,56993,GO:0005741,mitochondrial outer membrane,CC
+TOMM22,56993,GO:0005742,mitochondrial outer membrane translocase complex,CC
+TOMM22,56993,GO:0016020,membrane,CC
+TOMM22,56993,GO:0005515,protein binding,MF
+TOMM22,56993,GO:0008320,protein transmembrane transporter activity,MF
+TOMM22,56993,GO:0030943,mitochondrion targeting sequence binding,MF
+CTSS,1520,GO:0002224,toll-like receptor signaling pathway,BP
+CTSS,1520,GO:0002250,adaptive immune response,BP
+CTSS,1520,GO:0002577,regulation of antigen processing and presentation,BP
+CTSS,1520,GO:0006508,proteolysis,BP
+CTSS,1520,GO:0006955,immune response,BP
+CTSS,1520,GO:0010447,response to acidic pH,BP
+CTSS,1520,GO:0016485,protein processing,BP
+CTSS,1520,GO:0019882,antigen processing and presentation,BP
+CTSS,1520,GO:0019886,antigen processing and presentation of exogenous peptide antigen via MHC class II,BP
+CTSS,1520,GO:0022617,extracellular matrix disassembly,BP
+CTSS,1520,GO:0030163,protein catabolic process,BP
+CTSS,1520,GO:0030574,collagen catabolic process,BP
+CTSS,1520,GO:0034769,basement membrane disassembly,BP
+CTSS,1520,GO:0048002,antigen processing and presentation of peptide antigen,BP
+CTSS,1520,GO:0097067,cellular response to thyroid hormone stimulus,BP
+CTSS,1520,GO:2001259,positive regulation of cation channel activity,BP
+CTSS,1520,GO:0005576,extracellular region,CC
+CTSS,1520,GO:0005615,extracellular space,CC
+CTSS,1520,GO:0005764,lysosome,CC
+CTSS,1520,GO:0005770,late endosome,CC
+CTSS,1520,GO:0031012,extracellular matrix,CC
+CTSS,1520,GO:0031410,cytoplasmic vesicle,CC
+CTSS,1520,GO:0036021,endolysosome lumen,CC
+CTSS,1520,GO:0043202,lysosomal lumen,CC
+CTSS,1520,GO:0045335,phagocytic vesicle,CC
+CTSS,1520,GO:1904724,tertiary granule lumen,CC
+CTSS,1520,GO:1904813,ficolin-1-rich granule lumen,CC
+CTSS,1520,GO:0001968,fibronectin binding,MF
+CTSS,1520,GO:0004197,cysteine-type endopeptidase activity,MF
+CTSS,1520,GO:0004252,serine-type endopeptidase activity,MF
+CTSS,1520,GO:0005515,protein binding,MF
+CTSS,1520,GO:0005518,collagen binding,MF
+CTSS,1520,GO:0008233,peptidase activity,MF
+CTSS,1520,GO:0008234,cysteine-type peptidase activity,MF
+CTSS,1520,GO:0016787,hydrolase activity,MF
+CTSS,1520,GO:0043236,laminin binding,MF
+CTSS,1520,GO:0043394,proteoglycan binding,MF
+SERPINA3,12,GO:0006953,acute-phase response,BP
+SERPINA3,12,GO:0006954,inflammatory response,BP
+SERPINA3,12,GO:0019216,regulation of lipid metabolic process,BP
+SERPINA3,12,GO:0030277,maintenance of gastrointestinal epithelium,BP
+SERPINA3,12,GO:0034097,response to cytokine,BP
+SERPINA3,12,GO:0005576,extracellular region,CC
+SERPINA3,12,GO:0005615,extracellular space,CC
+SERPINA3,12,GO:0005634,nucleus,CC
+SERPINA3,12,GO:0031012,extracellular matrix,CC
+SERPINA3,12,GO:0031093,platelet alpha granule lumen,CC
+SERPINA3,12,GO:0034774,secretory granule lumen,CC
+SERPINA3,12,GO:0035578,azurophil granule lumen,CC
+SERPINA3,12,GO:0070062,extracellular exosome,CC
+SERPINA3,12,GO:0072562,blood microparticle,CC
+SERPINA3,12,GO:0003677,DNA binding,MF
+SERPINA3,12,GO:0004867,serine-type endopeptidase inhibitor activity,MF
+SERPINA3,12,GO:0005515,protein binding,MF
+SERPINA3,12,GO:0030414,peptidase inhibitor activity,MF
+AQP1,358,GO:0003091,renal water homeostasis,BP
+AQP1,358,GO:0003097,renal water transport,BP
+AQP1,358,GO:0006813,potassium ion transport,BP
+AQP1,358,GO:0006833,water transport,BP
+AQP1,358,GO:0006884,cell volume homeostasis,BP
+AQP1,358,GO:0006972,hyperosmotic response,BP
+AQP1,358,GO:0009992,intracellular water homeostasis,BP
+AQP1,358,GO:0015670,carbon dioxide transport,BP
+AQP1,358,GO:0015793,glycerol transmembrane transport,BP
+AQP1,358,GO:0019725,cellular homeostasis,BP
+AQP1,358,GO:0021670,lateral ventricle development,BP
+AQP1,358,GO:0030157,pancreatic juice secretion,BP
+AQP1,358,GO:0030185,nitric oxide transport,BP
+AQP1,358,GO:0030950,establishment or maintenance of actin cytoskeleton polarity,BP
+AQP1,358,GO:0033326,cerebrospinal fluid secretion,BP
+AQP1,358,GO:0034644,cellular response to UV,BP
+AQP1,358,GO:0035377,transepithelial water transport,BP
+AQP1,358,GO:0035378,carbon dioxide transmembrane transport,BP
+AQP1,358,GO:0042476,odontogenesis,BP
+AQP1,358,GO:0043066,negative regulation of apoptotic process,BP
+AQP1,358,GO:0045766,positive regulation of angiogenesis,BP
+AQP1,358,GO:0046878,positive regulation of saliva secretion,BP
+AQP1,358,GO:0048146,positive regulation of fibroblast proliferation,BP
+AQP1,358,GO:0050829,defense response to Gram-negative bacterium,BP
+AQP1,358,GO:0050891,multicellular organismal-level water homeostasis,BP
+AQP1,358,GO:0055085,transmembrane transport,BP
+AQP1,358,GO:0070301,cellular response to hydrogen peroxide,BP
+AQP1,358,GO:0071260,cellular response to mechanical stimulus,BP
+AQP1,358,GO:0071280,cellular response to copper ion,BP
+AQP1,358,GO:0071288,cellular response to mercury ion,BP
+AQP1,358,GO:0071300,cellular response to retinoic acid,BP
+AQP1,358,GO:0071320,cellular response to cAMP,BP
+AQP1,358,GO:0071456,cellular response to hypoxia,BP
+AQP1,358,GO:0071472,cellular response to salt stress,BP
+AQP1,358,GO:0071474,cellular hyperosmotic response,BP
+AQP1,358,GO:0071549,cellular response to dexamethasone stimulus,BP
+AQP1,358,GO:0071732,cellular response to nitric oxide,BP
+AQP1,358,GO:0071805,potassium ion transmembrane transport,BP
+AQP1,358,GO:0072220,metanephric descending thin limb development,BP
+AQP1,358,GO:0072230,metanephric proximal straight tubule development,BP
+AQP1,358,GO:0072232,metanephric proximal convoluted tubule segment 2 development,BP
+AQP1,358,GO:0072239,metanephric glomerulus vasculature development,BP
+AQP1,358,GO:0072488,ammonium transmembrane transport,BP
+AQP1,358,GO:0080170,hydrogen peroxide transmembrane transport,BP
+AQP1,358,GO:0098655,monoatomic cation transmembrane transport,BP
+AQP1,358,GO:0005634,nucleus,CC
+AQP1,358,GO:0005737,cytoplasm,CC
+AQP1,358,GO:0005886,plasma membrane,CC
+AQP1,358,GO:0005903,brush border,CC
+AQP1,358,GO:0009925,basal plasma membrane,CC
+AQP1,358,GO:0016020,membrane,CC
+AQP1,358,GO:0016323,basolateral plasma membrane,CC
+AQP1,358,GO:0016324,apical plasma membrane,CC
+AQP1,358,GO:0030424,axon,CC
+AQP1,358,GO:0031526,brush border membrane,CC
+AQP1,358,GO:0031965,nuclear membrane,CC
+AQP1,358,GO:0042383,sarcolemma,CC
+AQP1,358,GO:0045177,apical part of cell,CC
+AQP1,358,GO:0070062,extracellular exosome,CC
+AQP1,358,GO:0170014,ankyrin-1 complex,CC
+AQP1,358,GO:0005223,intracellularly cGMP-activated cation channel activity,MF
+AQP1,358,GO:0005267,potassium channel activity,MF
+AQP1,358,GO:0005372,water transmembrane transporter activity,MF
+AQP1,358,GO:0005515,protein binding,MF
+AQP1,358,GO:0008519,ammonium channel activity,MF
+AQP1,358,GO:0015079,potassium ion transmembrane transporter activity,MF
+AQP1,358,GO:0015168,glycerol transmembrane transporter activity,MF
+AQP1,358,GO:0015250,water channel activity,MF
+AQP1,358,GO:0015267,channel activity,MF
+AQP1,358,GO:0022857,transmembrane transporter activity,MF
+AQP1,358,GO:0030184,nitric oxide transmembrane transporter activity,MF
+AQP1,358,GO:0035379,carbon dioxide transmembrane transporter activity,MF
+AQP1,358,GO:0042802,identical protein binding,MF
+AQP1,358,GO:0046875,ephrin receptor binding,MF
+AQP1,358,GO:0140070,hydrogen peroxide channel activity,MF
+CLDN5,7122,GO:0003151,outflow tract morphogenesis,BP
+CLDN5,7122,GO:0007043,cell-cell junction assembly,BP
+CLDN5,7122,GO:0007179,transforming growth factor beta receptor signaling pathway,BP
+CLDN5,7122,GO:0007612,learning,BP
+CLDN5,7122,GO:0008284,positive regulation of cell population proliferation,BP
+CLDN5,7122,GO:0010628,positive regulation of gene expression,BP
+CLDN5,7122,GO:0010629,negative regulation of gene expression,BP
+CLDN5,7122,GO:0016338,calcium-independent cell-cell adhesion,BP
+CLDN5,7122,GO:0016525,negative regulation of angiogenesis,BP
+CLDN5,7122,GO:0030336,negative regulation of cell migration,BP
+CLDN5,7122,GO:0035633,maintenance of blood-brain barrier,BP
+CLDN5,7122,GO:0042552,myelination,BP
+CLDN5,7122,GO:0043116,negative regulation of vascular permeability,BP
+CLDN5,7122,GO:0045471,response to ethanol,BP
+CLDN5,7122,GO:0060021,roof of mouth development,BP
+CLDN5,7122,GO:0060325,face morphogenesis,BP
+CLDN5,7122,GO:0120192,tight junction assembly,BP
+CLDN5,7122,GO:1903142,positive regulation of establishment of endothelial barrier,BP
+CLDN5,7122,GO:1903348,positive regulation of bicellular tight junction assembly,BP
+CLDN5,7122,GO:1990963,establishment of blood-retinal barrier,BP
+CLDN5,7122,GO:0005886,plasma membrane,CC
+CLDN5,7122,GO:0005911,cell-cell junction,CC
+CLDN5,7122,GO:0005923,bicellular tight junction,CC
+CLDN5,7122,GO:0016020,membrane,CC
+CLDN5,7122,GO:0016327,apicolateral plasma membrane,CC
+CLDN5,7122,GO:0016328,lateral plasma membrane,CC
+CLDN5,7122,GO:0030054,cell junction,CC
+CLDN5,7122,GO:0030864,cortical actin cytoskeleton,CC
+CLDN5,7122,GO:0033270,paranode region of axon,CC
+CLDN5,7122,GO:0043220,Schmidt-Lanterman incisure,CC
+CLDN5,7122,GO:0070160,tight junction,CC
+CLDN5,7122,GO:0005198,structural molecule activity,MF
+CLDN5,7122,GO:0005515,protein binding,MF
+CLDN5,7122,GO:0042802,identical protein binding,MF
+CD1C,911,GO:0001916,positive regulation of T cell mediated cytotoxicity,BP
+CD1C,911,GO:0002250,adaptive immune response,BP
+CD1C,911,GO:0002286,T cell activation involved in immune response,BP
+CD1C,911,GO:0002376,immune system process,BP
+CD1C,911,GO:0006955,immune response,BP
+CD1C,911,GO:0048006,"antigen processing and presentation, endogenous lipid antigen via MHC class Ib",BP
+CD1C,911,GO:0048007,"antigen processing and presentation, exogenous lipid antigen via MHC class Ib",BP
+CD1C,911,GO:0005615,extracellular space,CC
+CD1C,911,GO:0005764,lysosome,CC
+CD1C,911,GO:0005886,plasma membrane,CC
+CD1C,911,GO:0009897,external side of plasma membrane,CC
+CD1C,911,GO:0010008,endosome membrane,CC
+CD1C,911,GO:0005515,protein binding,MF
+CD1C,911,GO:0008289,lipid binding,MF
+CD1C,911,GO:0030883,endogenous lipid antigen binding,MF
+CD1C,911,GO:0030884,exogenous lipid antigen binding,MF
+CD1C,911,GO:0051861,glycolipid binding,MF
+CD1C,911,GO:0071723,lipopeptide binding,MF

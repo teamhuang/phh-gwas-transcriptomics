@@ -1,0 +1,16 @@
+section,detail,estimate
+A. Primary and robustness methods (TwoSampleMR 0.7.14; harmonised data; effect per exposure unit),"Inverse-variance weighted (primary, 4 IVs)","OR 1.486 [1.211–1.824], P=0.0001486, Q P=0.741 (Q_df=3)"
+A. Primary and robustness methods (TwoSampleMR 0.7.14; harmonised data; effect per exposure unit),Weighted median,"Weighted median OR 1.474 [1.201–1.809], P=0.0002015"
+A. Primary and robustness methods (TwoSampleMR 0.7.14; harmonised data; effect per exposure unit),Weighted mode,"Weighted mode OR 1.453 [1.184–1.782], P=0.03733"
+A. Primary and robustness methods (TwoSampleMR 0.7.14; harmonised data; effect per exposure unit),MR-Egger slope,"MR Egger OR 1.309 [0.929–1.844], P=0.2641"
+A. Primary and robustness methods (TwoSampleMR 0.7.14; harmonised data; effect per exposure unit),MR-Egger intercept (pleiotropy test),"intercept=0.02480, SE=0.02738, P=0.4607"
+A. Primary and robustness methods (TwoSampleMR 0.7.14; harmonised data; effect per exposure unit),"MR-PRESSO global test (1,000 sims, seed 42)",P=0.543 — no outliers identified at threshold 0.05
+B. Leave-one-IV-out (TwoSampleMR IVW on remaining 3 IVs),removed rs1017239,"OR 2.345 [0.898–6.123], P=0.08168"
+B. Leave-one-IV-out (TwoSampleMR IVW on remaining 3 IVs),removed rs144287946,"OR 1.484 [1.209–1.821], P=0.0001603"
+B. Leave-one-IV-out (TwoSampleMR IVW on remaining 3 IVs),removed rs66685023,"OR 1.456 [1.183–1.793], P=0.000398"
+B. Leave-one-IV-out (TwoSampleMR IVW on remaining 3 IVs),removed rs7206731,"OR 1.487 [1.210–1.827], P=0.0001596"
+C. Drop direction-unstable confounder IV,IVW after dropping direction-unstable IV(s): rs1017239,"OR 2.345 [0.898–6.123], P=0.0817, Q_p=0.843"
+D. Approximate per-IV Steiger directionality,per-IV Steiger: rs1017239,"r2xz=0.0513, r2yz=2.63e-05, correct=TRUE"
+D. Approximate per-IV Steiger directionality,per-IV Steiger: rs144287946,"r2xz=0.0015, r2yz=5.08e-07, correct=TRUE"
+D. Approximate per-IV Steiger directionality,per-IV Steiger: rs66685023,"r2xz=0.0018, r2yz=6.44e-06, correct=TRUE"
+D. Approximate per-IV Steiger directionality,per-IV Steiger: rs7206731,"r2xz=0.0016, r2yz=2.92e-07, correct=TRUE"

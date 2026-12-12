@@ -1,0 +1,2 @@
+gene,SNP,raw_b,raw_SE,raw_p,raw_Freq,A1,A2,Orientation,pipe_beta_exposure,pipe_se_exposure,scale_factor_pipe_over_raw,pipe_beta_equals_Z_over_sqrtN,z_abs_raw,z_abs_pipeline,beta_outcome,se_outcome,wald_pipe,wald_pipe_se,wald_raw,wald_raw_se
+GCAT,rs112558299,0.696506,0.0134318,0,0.0890395,G,C,N,0.2922672645,0.005636240758,0.4196191627,False,51.85500082,51.855,-0.0388402,0.0521372,-0.1328927482,0.1783887774,-0.05576434374,0.07485534942
