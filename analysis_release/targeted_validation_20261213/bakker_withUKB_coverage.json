@@ -1,0 +1,24 @@
+{
+  "n": 0,
+  "status": "not_estimable_no_fixed_instruments_available",
+  "source_md5": "e3543e0465f573909aecff995fa44d95",
+  "coverage": [
+    {
+      "SNP": "rs1017239",
+      "status": "missing"
+    },
+    {
+      "SNP": "rs144287946",
+      "status": "missing"
+    },
+    {
+      "SNP": "rs66685023",
+      "status": "missing"
+    },
+    {
+      "SNP": "rs7206731",
+      "status": "missing"
+    }
+  ],
+  "leave_one_out": {}
+}

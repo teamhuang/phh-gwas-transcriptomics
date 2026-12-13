@@ -1,0 +1,22 @@
+{
+  "locked_at_utc": "2026-12-13T08:33:26.960120+00:00",
+  "status": "Locked before inspecting outcome association rows",
+  "exposure": "CFDP1, original raw eQTLGen coefficients",
+  "variants": [
+    "rs1017239",
+    "rs144287946",
+    "rs66685023",
+    "rs7206731"
+  ],
+  "outcome_file_id": 29146425,
+  "outcome": "Bakker European aneurysmal SAH, excluding UK Biobank",
+  "rules": [
+    "Exact rsID and allele matching; no outcome-P selection or proxies",
+    "All eligible matched original instruments; record missingness",
+    "Primary multiplicative random-effects IVW, variance inflation max(1,Q/(k-1))",
+    "Report Wald ratios, weights, leave-one-out and fixed-effect sensitivity",
+    "Single prespecified candidate for this targeted post hoc test; two-sided nominal P<0.05",
+    "Study-wide exploratory selection remains; independence conditional on cohort audit",
+    "No raw Bakker statistics redistributed; reproduce by downloading source"
+  ]
+}

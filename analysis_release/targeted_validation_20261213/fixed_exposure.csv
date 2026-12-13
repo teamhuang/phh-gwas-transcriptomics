@@ -1,0 +1,5 @@
+SNP,effect_allele.exposure,other_allele.exposure,beta.exposure,se.exposure
+rs1017239,C,T,0.386979,0.0093476
+rs144287946,G,A,0.322158,0.0461122
+rs66685023,T,C,-0.0764996,0.00998533
+rs7206731,G,A,0.126803,0.0179797
