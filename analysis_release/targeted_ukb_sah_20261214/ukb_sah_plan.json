@@ -1,0 +1,14 @@
+{
+  "time_utc": "2026-12-13T16:21:11.057314+00:00",
+  "endpoint": "I60 main hospital ICD10 diagnosis; both sexes",
+  "cases": 642,
+  "controls": 360552,
+  "instruments": [
+    "rs1017239",
+    "rs144287946",
+    "rs66685023",
+    "rs7206731"
+  ],
+  "rule": "All four original tools attempted; exclude source low confidence flags; exact build37 coordinate+alleles; linear probability MRE-IVW; no outcome-P selection or proxies",
+  "interpretation": "UKB distinct from FinnGen, reuses participants in prior three-biobank assessment; not another independent cohort relative to that assessment"
+}
