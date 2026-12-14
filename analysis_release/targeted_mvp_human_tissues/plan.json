@@ -1,0 +1,7 @@
+{
+  "recorded_utc": "2026-12-14T04:31:20.769797+00:00",
+  "primary": "MVP EUR Phe_430_1 SAH. Fixed CFDP1 variants rs1017239 C/T .386979, rs144287946 G/A .322158, rs66685023 T/C -.0764996, rs7206731 G/A .126803. All exact, allele-consistent, imputation r2>=0.3, no P filter or proxies. MRE IVW, 95% CI, lead omission.",
+  "secondary": "RP11-252K23.2 rs11149831 G/A .674888 Wald. rs2738814 locus check. Retain all outcomes. No cross-scale pooling. Use approximate design power at FinnGen estimate. Other cohorts contextual.",
+  "tissue": "CFDP1 RP11-252K23.2 BCAR1 GCAT TRIOBP. Donor summaries by cell class. Exploratory BH for tests available within each dataset. No treating cells as independent. Report annotation missingness.",
+  "selection": "BH within 400 non-reverse pairs, 728 not directly reusing endpoint, 810 original as reference. Descriptive post hoc only."
+}

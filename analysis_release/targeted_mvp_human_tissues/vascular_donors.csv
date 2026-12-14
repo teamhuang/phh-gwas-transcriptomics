@@ -1,0 +1,236 @@
+gene,cell,condition,sample,n,detected,percent
+CFDP1,Smooth muscle,aneurysm,Ax-12-13,124,26,20.96774194
+CFDP1,Smooth muscle,aneurysm,Ax-3623,4,1,25
+CFDP1,Smooth muscle,aneurysm,Ax1116,107,17,15.88785047
+CFDP1,Smooth muscle,aneurysm,Ax2623_TB039,88,16,18.18181818
+CFDP1,Smooth muscle,aneurysm,TB045,21,8,38.0952381
+CFDP1,Smooth muscle,aneurysm,a1211,125,6,4.8
+CFDP1,Smooth muscle,aneurysm,a1217,62,10,16.12903226
+CFDP1,Smooth muscle,control,UCSF-2021-009,392,95,24.23469388
+CFDP1,Smooth muscle,control,UCSF-2022-006,118,28,23.72881356
+CFDP1,Smooth muscle,control,UCSF-2023-003,584,169,28.93835616
+CFDP1,Smooth muscle,control,ctrl085_L,2358,644,27.31128075
+CFDP1,Smooth muscle,control,ctrl086_1,7297,2018,27.65520077
+CFDP1,Smooth muscle,control,ctrl086_2,3126,787,25.1759437
+CFDP1,Smooth muscle,control,ctrl099_21,13281,2424,18.25163768
+CFDP1,Smooth muscle,control,ctrl099_22,5082,1180,23.21920504
+CFDP1,Endothelial,aneurysm,Ax-12-13,26,11,42.30769231
+CFDP1,Endothelial,aneurysm,Ax-3623,2,0,0
+CFDP1,Endothelial,aneurysm,Ax1116,47,16,34.04255319
+CFDP1,Endothelial,aneurysm,Ax2623_TB039,39,16,41.02564103
+CFDP1,Endothelial,aneurysm,Ax4323,22,8,36.36363636
+CFDP1,Endothelial,aneurysm,TB045,3,1,33.33333333
+CFDP1,Endothelial,aneurysm,a1211,187,43,22.99465241
+CFDP1,Endothelial,aneurysm,a1217,91,36,39.56043956
+CFDP1,Endothelial,control,UCSF-2021-009,34,12,35.29411765
+CFDP1,Endothelial,control,UCSF-2022-006,10,4,40
+CFDP1,Endothelial,control,UCSF-2023-003,36,8,22.22222222
+CFDP1,Endothelial,control,ctrl085_L,843,287,34.04507711
+CFDP1,Endothelial,control,ctrl086_1,927,260,28.04746494
+CFDP1,Endothelial,control,ctrl086_2,369,111,30.08130081
+CFDP1,Endothelial,control,ctrl099_21,3582,900,25.12562814
+CFDP1,Endothelial,control,ctrl099_22,502,159,31.67330677
+CFDP1,Fibroblast,aneurysm,Ax-12-13,831,185,22.26233454
+CFDP1,Fibroblast,aneurysm,Ax-3623,17,2,11.76470588
+CFDP1,Fibroblast,aneurysm,Ax1116,137,30,21.89781022
+CFDP1,Fibroblast,aneurysm,Ax2623_TB039,107,24,22.42990654
+CFDP1,Fibroblast,aneurysm,Ax4323,21,3,14.28571429
+CFDP1,Fibroblast,aneurysm,TB045,35,8,22.85714286
+CFDP1,Fibroblast,aneurysm,a1211,1522,179,11.760841
+CFDP1,Fibroblast,aneurysm,a1217,1195,131,10.9623431
+CFDP1,Fibroblast,control,UCSF-2021-009,368,121,32.88043478
+CFDP1,Fibroblast,control,UCSF-2022-006,181,58,32.0441989
+CFDP1,Fibroblast,control,UCSF-2023-003,800,262,32.75
+CFDP1,Fibroblast,control,ctrl085_L,218,63,28.89908257
+CFDP1,Fibroblast,control,ctrl086_1,689,142,20.6095791
+CFDP1,Fibroblast,control,ctrl086_2,220,47,21.36363636
+CFDP1,Fibroblast,control,ctrl099_21,1336,259,19.38622754
+CFDP1,Fibroblast,control,ctrl099_22,877,201,22.91904219
+RP11-252K23.2,Smooth muscle,aneurysm,Ax-12-13,124,0,0
+RP11-252K23.2,Smooth muscle,aneurysm,Ax-3623,4,0,0
+RP11-252K23.2,Smooth muscle,aneurysm,Ax1116,107,0,0
+RP11-252K23.2,Smooth muscle,aneurysm,Ax2623_TB039,88,0,0
+RP11-252K23.2,Smooth muscle,aneurysm,TB045,21,0,0
+RP11-252K23.2,Smooth muscle,aneurysm,a1211,125,0,0
+RP11-252K23.2,Smooth muscle,aneurysm,a1217,62,0,0
+RP11-252K23.2,Smooth muscle,control,UCSF-2021-009,392,0,0
+RP11-252K23.2,Smooth muscle,control,UCSF-2022-006,118,0,0
+RP11-252K23.2,Smooth muscle,control,UCSF-2023-003,584,0,0
+RP11-252K23.2,Smooth muscle,control,ctrl085_L,2358,0,0
+RP11-252K23.2,Smooth muscle,control,ctrl086_1,7297,0,0
+RP11-252K23.2,Smooth muscle,control,ctrl086_2,3126,0,0
+RP11-252K23.2,Smooth muscle,control,ctrl099_21,13281,0,0
+RP11-252K23.2,Smooth muscle,control,ctrl099_22,5082,0,0
+RP11-252K23.2,Endothelial,aneurysm,Ax-12-13,26,0,0
+RP11-252K23.2,Endothelial,aneurysm,Ax-3623,2,0,0
+RP11-252K23.2,Endothelial,aneurysm,Ax1116,47,0,0
+RP11-252K23.2,Endothelial,aneurysm,Ax2623_TB039,39,0,0
+RP11-252K23.2,Endothelial,aneurysm,Ax4323,22,0,0
+RP11-252K23.2,Endothelial,aneurysm,TB045,3,0,0
+RP11-252K23.2,Endothelial,aneurysm,a1211,187,0,0
+RP11-252K23.2,Endothelial,aneurysm,a1217,91,0,0
+RP11-252K23.2,Endothelial,control,UCSF-2021-009,34,0,0
+RP11-252K23.2,Endothelial,control,UCSF-2022-006,10,0,0
+RP11-252K23.2,Endothelial,control,UCSF-2023-003,36,0,0
+RP11-252K23.2,Endothelial,control,ctrl085_L,843,0,0
+RP11-252K23.2,Endothelial,control,ctrl086_1,927,0,0
+RP11-252K23.2,Endothelial,control,ctrl086_2,369,0,0
+RP11-252K23.2,Endothelial,control,ctrl099_21,3582,0,0
+RP11-252K23.2,Endothelial,control,ctrl099_22,502,0,0
+RP11-252K23.2,Fibroblast,aneurysm,Ax-12-13,831,0,0
+RP11-252K23.2,Fibroblast,aneurysm,Ax-3623,17,0,0
+RP11-252K23.2,Fibroblast,aneurysm,Ax1116,137,0,0
+RP11-252K23.2,Fibroblast,aneurysm,Ax2623_TB039,107,0,0
+RP11-252K23.2,Fibroblast,aneurysm,Ax4323,21,0,0
+RP11-252K23.2,Fibroblast,aneurysm,TB045,35,0,0
+RP11-252K23.2,Fibroblast,aneurysm,a1211,1522,0,0
+RP11-252K23.2,Fibroblast,aneurysm,a1217,1195,0,0
+RP11-252K23.2,Fibroblast,control,UCSF-2021-009,368,0,0
+RP11-252K23.2,Fibroblast,control,UCSF-2022-006,181,0,0
+RP11-252K23.2,Fibroblast,control,UCSF-2023-003,800,0,0
+RP11-252K23.2,Fibroblast,control,ctrl085_L,218,0,0
+RP11-252K23.2,Fibroblast,control,ctrl086_1,689,0,0
+RP11-252K23.2,Fibroblast,control,ctrl086_2,220,0,0
+RP11-252K23.2,Fibroblast,control,ctrl099_21,1336,0,0
+RP11-252K23.2,Fibroblast,control,ctrl099_22,877,0,0
+BCAR1,Smooth muscle,aneurysm,Ax-12-13,124,4,3.225806452
+BCAR1,Smooth muscle,aneurysm,Ax-3623,4,1,25
+BCAR1,Smooth muscle,aneurysm,Ax1116,107,13,12.14953271
+BCAR1,Smooth muscle,aneurysm,Ax2623_TB039,88,14,15.90909091
+BCAR1,Smooth muscle,aneurysm,TB045,21,3,14.28571429
+BCAR1,Smooth muscle,aneurysm,a1211,125,17,13.6
+BCAR1,Smooth muscle,aneurysm,a1217,62,12,19.35483871
+BCAR1,Smooth muscle,control,UCSF-2021-009,392,47,11.98979592
+BCAR1,Smooth muscle,control,UCSF-2022-006,118,7,5.93220339
+BCAR1,Smooth muscle,control,UCSF-2023-003,584,43,7.363013699
+BCAR1,Smooth muscle,control,ctrl085_L,2358,141,5.979643766
+BCAR1,Smooth muscle,control,ctrl086_1,7297,1048,14.3620666
+BCAR1,Smooth muscle,control,ctrl086_2,3126,354,11.3243762
+BCAR1,Smooth muscle,control,ctrl099_21,13281,895,6.73895038
+BCAR1,Smooth muscle,control,ctrl099_22,5082,535,10.52735144
+BCAR1,Endothelial,aneurysm,Ax-12-13,26,3,11.53846154
+BCAR1,Endothelial,aneurysm,Ax-3623,2,0,0
+BCAR1,Endothelial,aneurysm,Ax1116,47,10,21.27659574
+BCAR1,Endothelial,aneurysm,Ax2623_TB039,39,14,35.8974359
+BCAR1,Endothelial,aneurysm,Ax4323,22,5,22.72727273
+BCAR1,Endothelial,aneurysm,TB045,3,1,33.33333333
+BCAR1,Endothelial,aneurysm,a1211,187,55,29.41176471
+BCAR1,Endothelial,aneurysm,a1217,91,36,39.56043956
+BCAR1,Endothelial,control,UCSF-2021-009,34,6,17.64705882
+BCAR1,Endothelial,control,UCSF-2022-006,10,1,10
+BCAR1,Endothelial,control,UCSF-2023-003,36,2,5.555555556
+BCAR1,Endothelial,control,ctrl085_L,843,106,12.57413998
+BCAR1,Endothelial,control,ctrl086_1,927,78,8.414239482
+BCAR1,Endothelial,control,ctrl086_2,369,24,6.504065041
+BCAR1,Endothelial,control,ctrl099_21,3582,255,7.118927973
+BCAR1,Endothelial,control,ctrl099_22,502,105,20.91633466
+BCAR1,Fibroblast,aneurysm,Ax-12-13,831,51,6.137184116
+BCAR1,Fibroblast,aneurysm,Ax-3623,17,1,5.882352941
+BCAR1,Fibroblast,aneurysm,Ax1116,137,7,5.109489051
+BCAR1,Fibroblast,aneurysm,Ax2623_TB039,107,5,4.672897196
+BCAR1,Fibroblast,aneurysm,Ax4323,21,0,0
+BCAR1,Fibroblast,aneurysm,TB045,35,1,2.857142857
+BCAR1,Fibroblast,aneurysm,a1211,1522,198,13.00919842
+BCAR1,Fibroblast,aneurysm,a1217,1195,205,17.15481172
+BCAR1,Fibroblast,control,UCSF-2021-009,368,51,13.85869565
+BCAR1,Fibroblast,control,UCSF-2022-006,181,12,6.629834254
+BCAR1,Fibroblast,control,UCSF-2023-003,800,50,6.25
+BCAR1,Fibroblast,control,ctrl085_L,218,15,6.880733945
+BCAR1,Fibroblast,control,ctrl086_1,689,25,3.628447025
+BCAR1,Fibroblast,control,ctrl086_2,220,3,1.363636364
+BCAR1,Fibroblast,control,ctrl099_21,1336,65,4.865269461
+BCAR1,Fibroblast,control,ctrl099_22,877,118,13.45496009
+GCAT,Smooth muscle,aneurysm,Ax-12-13,124,2,1.612903226
+GCAT,Smooth muscle,aneurysm,Ax-3623,4,0,0
+GCAT,Smooth muscle,aneurysm,Ax1116,107,1,0.9345794393
+GCAT,Smooth muscle,aneurysm,Ax2623_TB039,88,0,0
+GCAT,Smooth muscle,aneurysm,TB045,21,1,4.761904762
+GCAT,Smooth muscle,aneurysm,a1211,125,3,2.4
+GCAT,Smooth muscle,aneurysm,a1217,62,3,4.838709677
+GCAT,Smooth muscle,control,UCSF-2021-009,392,1,0.2551020408
+GCAT,Smooth muscle,control,UCSF-2022-006,118,0,0
+GCAT,Smooth muscle,control,UCSF-2023-003,584,5,0.8561643836
+GCAT,Smooth muscle,control,ctrl085_L,2358,87,3.68956743
+GCAT,Smooth muscle,control,ctrl086_1,7297,343,4.700561875
+GCAT,Smooth muscle,control,ctrl086_2,3126,104,3.326935381
+GCAT,Smooth muscle,control,ctrl099_21,13281,43,0.3237708004
+GCAT,Smooth muscle,control,ctrl099_22,5082,154,3.03030303
+GCAT,Endothelial,aneurysm,Ax-12-13,26,0,0
+GCAT,Endothelial,aneurysm,Ax-3623,2,0,0
+GCAT,Endothelial,aneurysm,Ax1116,47,0,0
+GCAT,Endothelial,aneurysm,Ax2623_TB039,39,0,0
+GCAT,Endothelial,aneurysm,Ax4323,22,0,0
+GCAT,Endothelial,aneurysm,TB045,3,0,0
+GCAT,Endothelial,aneurysm,a1211,187,3,1.604278075
+GCAT,Endothelial,aneurysm,a1217,91,3,3.296703297
+GCAT,Endothelial,control,UCSF-2021-009,34,1,2.941176471
+GCAT,Endothelial,control,UCSF-2022-006,10,0,0
+GCAT,Endothelial,control,UCSF-2023-003,36,0,0
+GCAT,Endothelial,control,ctrl085_L,843,10,1.18623962
+GCAT,Endothelial,control,ctrl086_1,927,18,1.941747573
+GCAT,Endothelial,control,ctrl086_2,369,2,0.5420054201
+GCAT,Endothelial,control,ctrl099_21,3582,30,0.837520938
+GCAT,Endothelial,control,ctrl099_22,502,4,0.796812749
+GCAT,Fibroblast,aneurysm,Ax-12-13,831,13,1.564380265
+GCAT,Fibroblast,aneurysm,Ax-3623,17,1,5.882352941
+GCAT,Fibroblast,aneurysm,Ax1116,137,0,0
+GCAT,Fibroblast,aneurysm,Ax2623_TB039,107,0,0
+GCAT,Fibroblast,aneurysm,Ax4323,21,0,0
+GCAT,Fibroblast,aneurysm,TB045,35,1,2.857142857
+GCAT,Fibroblast,aneurysm,a1211,1522,71,4.664914586
+GCAT,Fibroblast,aneurysm,a1217,1195,91,7.615062762
+GCAT,Fibroblast,control,UCSF-2021-009,368,6,1.630434783
+GCAT,Fibroblast,control,UCSF-2022-006,181,5,2.762430939
+GCAT,Fibroblast,control,UCSF-2023-003,800,8,1
+GCAT,Fibroblast,control,ctrl085_L,218,8,3.669724771
+GCAT,Fibroblast,control,ctrl086_1,689,25,3.628447025
+GCAT,Fibroblast,control,ctrl086_2,220,15,6.818181818
+GCAT,Fibroblast,control,ctrl099_21,1336,49,3.667664671
+GCAT,Fibroblast,control,ctrl099_22,877,20,2.28050171
+TRIOBP,Smooth muscle,aneurysm,Ax-12-13,124,8,6.451612903
+TRIOBP,Smooth muscle,aneurysm,Ax-3623,4,0,0
+TRIOBP,Smooth muscle,aneurysm,Ax1116,107,11,10.28037383
+TRIOBP,Smooth muscle,aneurysm,Ax2623_TB039,88,10,11.36363636
+TRIOBP,Smooth muscle,aneurysm,TB045,21,1,4.761904762
+TRIOBP,Smooth muscle,aneurysm,a1211,125,7,5.6
+TRIOBP,Smooth muscle,aneurysm,a1217,62,4,6.451612903
+TRIOBP,Smooth muscle,control,UCSF-2021-009,392,34,8.673469388
+TRIOBP,Smooth muscle,control,UCSF-2022-006,118,5,4.237288136
+TRIOBP,Smooth muscle,control,UCSF-2023-003,584,28,4.794520548
+TRIOBP,Smooth muscle,control,ctrl085_L,2358,386,16.36980492
+TRIOBP,Smooth muscle,control,ctrl086_1,7297,1792,24.55803755
+TRIOBP,Smooth muscle,control,ctrl086_2,3126,636,20.34548944
+TRIOBP,Smooth muscle,control,ctrl099_21,13281,1897,14.28356298
+TRIOBP,Smooth muscle,control,ctrl099_22,5082,983,19.34277843
+TRIOBP,Endothelial,aneurysm,Ax-12-13,26,4,15.38461538
+TRIOBP,Endothelial,aneurysm,Ax-3623,2,0,0
+TRIOBP,Endothelial,aneurysm,Ax1116,47,7,14.89361702
+TRIOBP,Endothelial,aneurysm,Ax2623_TB039,39,7,17.94871795
+TRIOBP,Endothelial,aneurysm,Ax4323,22,5,22.72727273
+TRIOBP,Endothelial,aneurysm,TB045,3,0,0
+TRIOBP,Endothelial,aneurysm,a1211,187,32,17.11229947
+TRIOBP,Endothelial,aneurysm,a1217,91,25,27.47252747
+TRIOBP,Endothelial,control,UCSF-2021-009,34,7,20.58823529
+TRIOBP,Endothelial,control,UCSF-2022-006,10,0,0
+TRIOBP,Endothelial,control,UCSF-2023-003,36,7,19.44444444
+TRIOBP,Endothelial,control,ctrl085_L,843,164,19.45432977
+TRIOBP,Endothelial,control,ctrl086_1,927,208,22.43797195
+TRIOBP,Endothelial,control,ctrl086_2,369,67,18.15718157
+TRIOBP,Endothelial,control,ctrl099_21,3582,604,16.86208822
+TRIOBP,Endothelial,control,ctrl099_22,502,108,21.51394422
+TRIOBP,Fibroblast,aneurysm,Ax-12-13,831,90,10.83032491
+TRIOBP,Fibroblast,aneurysm,Ax-3623,17,1,5.882352941
+TRIOBP,Fibroblast,aneurysm,Ax1116,137,18,13.13868613
+TRIOBP,Fibroblast,aneurysm,Ax2623_TB039,107,15,14.01869159
+TRIOBP,Fibroblast,aneurysm,Ax4323,21,3,14.28571429
+TRIOBP,Fibroblast,aneurysm,TB045,35,7,20
+TRIOBP,Fibroblast,aneurysm,a1211,1522,196,12.87779238
+TRIOBP,Fibroblast,aneurysm,a1217,1195,221,18.49372385
+TRIOBP,Fibroblast,control,UCSF-2021-009,368,37,10.05434783
+TRIOBP,Fibroblast,control,UCSF-2022-006,181,21,11.60220994
+TRIOBP,Fibroblast,control,UCSF-2023-003,800,101,12.625
+TRIOBP,Fibroblast,control,ctrl085_L,218,37,16.97247706
+TRIOBP,Fibroblast,control,ctrl086_1,689,230,33.38171263
+TRIOBP,Fibroblast,control,ctrl086_2,220,70,31.81818182
+TRIOBP,Fibroblast,control,ctrl099_21,1336,298,22.30538922
+TRIOBP,Fibroblast,control,ctrl099_22,877,206,23.48916762
